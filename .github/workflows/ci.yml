@@ -23,6 +23,7 @@ jobs:
       - name: Restore dependencies
         run: dotnet restore
 
+# CI workflow verification
       - name: Build solution
         run: dotnet build --no-restore
 
